@@ -1,7 +1,7 @@
 import React,{useEffect,useMemo,useState} from "react";
 import {LayoutDashboard,Users,CalendarCheck,ClipboardList,Settings,Search,Bell,ChevronDown,Clock3,CheckCircle2,MapPin,Download,Plus,Menu,X,ArrowUpRight,BriefcaseBusiness,UserRound,LogOut,SlidersHorizontal,CalendarDays,Check,AlertCircle,Trash2} from "lucide-react";
 const today=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jakarta"}).format(new Date());
-const time=()=>new Intl.DateTimeFormat("id-ID",{timeZone:"Asia/Jakarta",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date());
+const time=()=>new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Jakarta",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date());
 const dateLabel=()=>new Intl.DateTimeFormat("id-ID",{timeZone:"Asia/Jakarta",weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(new Date());
 const seed=[
 {id:"EMP-001",name:"Aditya Pratama",job:"Product Designer",dept:"Product",email:"aditya@contoh.id",shift:"Reguler",color:"lav"},
